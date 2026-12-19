@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Juan Manuel López Garcias — AI Engineer &amp; AI Product Developer">
+  <defs>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e5e7eb" stroke-width="1" stroke-opacity="0.8"/>
+    </pattern>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0077aa"/>
+      <stop offset="50%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#087a45"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan-light" cx="85%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#0077aa" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0077aa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-lime-light" cx="12%" cy="92%" r="40%">
+      <stop offset="0%" stop-color="#087a45" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#087a45" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0" y="0" width="1200" height="320" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Background -->
+    <rect width="1200" height="320" fill="#fafafa"/>
+    <rect width="1200" height="320" fill="url(#grid-light)"/>
+    <rect width="1200" height="320" fill="url(#glow-cyan-light)"/>
+    <rect width="1200" height="320" fill="url(#glow-lime-light)"/>
+
+    <!-- Top & bottom accent hairlines -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line-light)"/>
+    <rect x="0" y="318" width="1200" height="2" fill="url(#accent-line-light)" opacity="0.45"/>
+
+    <!-- Badge -->
+    <rect x="56" y="42" width="176" height="30" rx="6" fill="#ffffff" stroke="#0077aa" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="74" cy="57" r="4" fill="#0077aa"/>
+    <text x="88" y="61" fill="#0077aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4">// AI ENGINEER</text>
+
+    <!-- Main Name -->
+    <text x="56" y="138" fill="#0f0f1a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Juan Manuel López Garcias</text>
+
+    <!-- Subtitle -->
+    <text x="56" y="178" fill="#4b5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500">AI Product Developer  ·  LLM  ·  RAG  ·  Agents  ·  Automation</text>
+
+    <!-- Code-style tagline -->
+    <text x="56" y="214" fill="#59596c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">From prompt to production UI — FastAPI · pgvector · Next.js · n8n</text>
+
+    <!-- Right code card (ai-stack.ts) -->
+    <rect x="796" y="42" width="348" height="192" rx="12" fill="#ffffff" stroke="#d0d0dc" stroke-width="1"/>
+    <rect x="796" y="42" width="348" height="32" rx="12" fill="#f5f5f7"/>
+    <rect x="796" y="62" width="348" height="12" fill="#f5f5f7"/>
+    <line x1="796" y1="74" x2="1144" y2="74" stroke="#e5e5ec" stroke-width="1"/>
+    <circle cx="816" cy="58" r="4.5" fill="#ff5f56"/>
+    <circle cx="832" cy="58" r="4.5" fill="#ffbd2e"/>
+    <circle cx="848" cy="58" r="4.5" fill="#27c93f"/>
+    <text x="1128" y="62" text-anchor="end" fill="#59596c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">ai-stack.ts</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      <text x="814" y="100"><tspan fill="#6d28d9">const</tspan><tspan fill="#0f0f1a"> stack = {</tspan></text>
+      <text x="830" y="123"><tspan fill="#0077aa">llm</tspan><tspan fill="#59596c">:</tspan><tspan fill="#087a45"> "OpenAI · Gemini · Claude"</tspan><tspan fill="#59596c">,</tspan></text>
+      <text x="830" y="146"><tspan fill="#0077aa">rag</tspan><tspan fill="#59596c">:</tspan><tspan fill="#087a45"> "pgvector · Pinecone"</tspan><tspan fill="#59596c">,</tspan></text>
+      <text x="830" y="169"><tspan fill="#0077aa">ops</tspan><tspan fill="#59596c">:</tspan><tspan fill="#087a45"> "LangGraph · FastAPI · n8n"</tspan><tspan fill="#59596c">,</tspan></text>
+      <text x="830" y="192"><tspan fill="#0077aa">prod</tspan><tspan fill="#59596c">:</tspan><tspan fill="#c2410c"> "14K+ jobs · 99.5% uptime"</tspan></text>
+      <text x="814" y="215"><tspan fill="#0f0f1a">};</tspan></text>
+    </g>
+
+    <!-- Bottom divider -->
+    <line x1="56" y1="258" x2="1144" y2="258" stroke="#e5e5ec" stroke-width="1"/>
+
+    <!-- Footer -->
+    <text x="56" y="291" fill="#087a45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600">▸ jzepoldev.com</text>
+    <text x="1144" y="291" text-anchor="end" fill="#59596c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Villa Mercedes, AR · LATAM / Remote</text>
+  </g>
+
+  <!-- Outer subtle border -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#d0d0dc" stroke-width="1"/>
+</svg>
